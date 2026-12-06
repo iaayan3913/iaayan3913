@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://iaayan3913.github.io/Personal-Website/index.html"><img src="https://img.shields.io/badge/Website-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://aayan-islam.vercel.app"><img src="https://img.shields.io/badge/Website-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/aayanislam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=iaayan3913&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" />
 </p>
@@ -23,7 +23,7 @@
 - 🤖 Into robots that perceive and move: self-balancing bots, hexapods, camera-guided navigation
 - 🧠 Working with machine learning, from coursework models to grasp-planning pipelines
 - ⚡ Regular at hackathons: I like shipping something real in a weekend
-- 🌐 More about me on [my website](https://iaayan3913.github.io/Personal-Website/index.html)
+- 🌐 More about me on [my website](https://aayan-islam.vercel.app)
 
 ---
 
