@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://aayan-islam.vercel.app"><img src="https://img.shields.io/badge/Website-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/aayanislam"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=iaayan3913&style=for-the-badge&color=2c5364&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
