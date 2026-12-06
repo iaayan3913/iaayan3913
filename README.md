@@ -72,7 +72,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=iaayan3913&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=iaayan3913&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true" alt="Total contributions" />
 </p>
 
 <!-- Footer wave -->
